@@ -13,11 +13,22 @@ Skills:
 
 ## Installation
 ```bash
-npx skills add mdhb2/nalar-backlog-skills
+# all skills
+npx skills add mdhb2/nalar-backlog-skills --all
+# one skill
+npx skills add mdhb2/nalar-backlog-skills --skill nb-master
+# list available skills without installing
+npx skills add mdhb2/nalar-backlog-skills --list
 ```
-Installing a single skill with `--skill` is the intended contract but is not yet verified against the Skills CLI. Verify with `npx skills add --help` before documenting it as supported.
 
-Update and removal commands are not yet verified for this repository. Check `npx skills --help` (commands: `update`, `remove`, `list`).
+Verified locally with a path source on 2026-12-25: `-s nb-master`, `-s '*'`, `--list`, `remove nb-master`, `update`. `update` reported no project skills to update for a local path source.
+
+Update and removal:
+```bash
+npx skills update
+npx skills remove nb-master
+npx skills list
+```
 
 ## Usage
 Ask your agent to use `nb-master`, for example: "create a task for X with these acceptance criteria" or "show TASK-1 with its subtasks".

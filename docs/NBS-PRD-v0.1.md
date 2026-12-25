@@ -353,7 +353,7 @@ Repository MUST mendukung instalasi individual dan instalasi seluruh skill melal
 - Validate task, subtask, comments, docs, and decisions commands.
 - Record command output and limitations.
 
-### Phase 1 — Skill foundation
+### Phase 1 — Skill foundation — Done
 - Create repository structure.
 - Write skill frontmatter and SKILL.md.
 - Add references and templates.
