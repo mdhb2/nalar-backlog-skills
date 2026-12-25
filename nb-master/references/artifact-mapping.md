@@ -11,7 +11,7 @@
 | Discussion, progress, testing evidence | Task comment or notes | `--comment` / `--append-notes` |
 | Handoff | Task comment | `--comment` with handoff template |
 | Final result | Task final summary | `--final-summary` |
-| Taste | `backlog/docs/knowledge/taste/` | Phase 3 |
+| Taste | Doc under `knowledge/taste/proposed` or `knowledge/taste/active` | `nb-taste-learning` via `backlog doc create/edit` |
 
 ## Choosing
 - Reusable for many tasks: Doc.

@@ -4,7 +4,7 @@ Agent Skills that help AI coding agents read, create, and update project data in
 
 Skills:
 - `nb-master`: single entry point for tasks, subtasks, comments, docs, and decisions.
-- `nb-taste-learning`: proposes user preferences (Taste) for approval. Placeholder until Phase 3.
+- `nb-taste-learning`: learns user preferences (Taste) from corrections and repeated signals, proposes them, and stores only user-approved Taste as Backlog Docs.
 
 ## Prerequisites
 - Backlog.md CLI installed. Tested version: `2.0.6` (see `docs/NBS-CLI-validation-v0.1.md`). Install: `npm install -g backlog.md`. Do not use `npx backlog`; it can resolve to an unrelated package.

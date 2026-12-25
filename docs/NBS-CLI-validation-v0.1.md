@@ -29,6 +29,11 @@
 - `backlog doc create "Title" -p guides -l a,b -c "body"` writes `backlog/docs/guides/<Title>.md` and returns `doc-N`.
 - `backlog doc list`, `doc search`, `doc view doc-N [--plain|--json]`, `doc view ./path.md` work.
 - `backlog doc edit doc-N --title --content --add-label` works. `--content` replaces the whole body.
+- Nested path works: `doc create "T" -p knowledge/taste/proposed -l taste,proposed` writes `backlog/docs/knowledge/taste/proposed/T.md`.
+- `doc edit doc-N -p <path> --add-label --remove-label` moves the file and swaps labels.
+- `doc list --labels a,b --search "q" --json` works; `doc view doc-N --json` includes `id`, `path`, `labels`, `archived`, `content`, `referencedBy`.
+- `doc archive doc-N` moves the file to `backlog/archive/docs`, keeps the ID, hides it from active list/search; `doc list --archived` and `doc restore doc-N` work. `archive`/`restore` accept no `--plain`.
+- CLI owns the YAML frontmatter of a doc; body content is stored after it and returned verbatim in `--json`.
 
 ### Decisions
 - `backlog decision create "Title" --context --decision --consequences --alternatives` creates `proposed` by default.
@@ -67,4 +72,3 @@
 ## Open items carried forward
 - Pin minimum supported CLI version (`2.0.6` tested).
 - Confirm Skills CLI install syntax (Phase 1/4).
-- Taste storage path and ID scheme (Phase 3).

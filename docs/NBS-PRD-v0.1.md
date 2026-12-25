@@ -366,7 +366,7 @@ Repository MUST mendukung instalasi individual dan instalasi seluruh skill melal
 - Add write verification.
 - Add comments, Docs, and Decisions.
 
-### Phase 3 — `nb-taste-learning`
+### Phase 3 — `nb-taste-learning` — Done
 - Define Taste record format.
 - Implement signal evaluation and proposal.
 - Implement approval flow.
