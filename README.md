@@ -21,7 +21,7 @@ npx skills add mdhb2/nalar-backlog-skills --skill nb-master
 npx skills add mdhb2/nalar-backlog-skills --list
 ```
 
-Verified locally with a path source on 2026-12-25: `-s nb-master`, `-s '*'`, `--list`, `remove nb-master`, `update`. `update` reported no project skills to update for a local path source.
+Verified on 2026-12-25 with a local path source and with the GitHub source `mdhb2/nalar-backlog-skills` (`--list` and `-s nb-master`): `-s nb-master`, `-s '*'`, `--list`, `remove nb-master`, `update`. `update` reported no project skills to update for a local path source.
 
 Update and removal:
 ```bash
