@@ -399,14 +399,14 @@ The product is ready for initial release when:
 
 ## 17. Open Decisions / Validation Items
 
-These items are not assumed to be resolved:
+Resolved with user approval on 2026-12-25:
 
-- Confirm final GitHub repository owner and name.
-- Pin the minimum supported Backlog.md CLI version.
-- Confirm Skills CLI syntax for all-skill installation, update, and removal.
-- Confirm the final Taste storage convention and ID scheme.
-- Confirm whether task comments, implementation notes, and final summary should use separate CLI fields or one consistent convention.
-- Confirm the first runtime used as the release gate.
+- GitHub repository owner and name: `mdhb2/nalar-backlog-skills`.
+- Minimum supported Backlog.md CLI version: `2.0.6` (newer versions untested).
+- Skills CLI syntax (v1.12.2): `add --all`, `-s <skill>`, `--list`, `list`, `update`, `remove`, `--copy`.
+- Taste storage: Backlog Docs under `knowledge/taste/active` (labels `taste,active`) and `knowledge/taste/proposed` (labels `taste,proposed`); ID = Backlog `doc-N`; archive via `backlog doc archive`.
+- Task notes convention: `--append-notes` for implementation progress, `--comment` for testing evidence and handoff, `--final-summary` only during finalization.
+- Release gate runtime: OpenCode 2.6.7 (full test pass). OMP 19.8.8 is install + discovery only; Hermes is not tested. Full OMP and Hermes tests are skipped for v0.1 and both are documented as unsupported.
 
 ## 18. References
 

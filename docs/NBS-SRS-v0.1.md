@@ -1186,7 +1186,7 @@ NBS implementation is complete when:
 2. Exact Skills CLI version and verified install/update/remove syntax. — Resolved: 1.12.2; see `docs/NBS-Phase4-validation-v0.1.md`.
 3. Whether installed Backlog version exposes the same docs/decision commands shown here. — Verified on 2.0.6.
 4. Final Taste path and stable record identifier convention. — Resolved: `knowledge/taste/active|proposed`, ID = Backlog `doc-N`.
-5. First runtime to be used as release gate. — OpenCode (tested fully).
+5. First runtime to be used as release gate. — OpenCode 2.6.7 (tested fully). OMP/Hermes full tests skipped for v0.1 (user decision 2026-12-25).
 6. Whether the repository owner/name is confirmed as `mdhb2/nalar-backlog-skills`. — Verified install works from this GitHub source.
 7. OMP reference loading and CLI workflow. — Pending; `omp -p` hit a provider free-usage limit.
 8. Hermes runtime. — Not tested; binary not installed.
