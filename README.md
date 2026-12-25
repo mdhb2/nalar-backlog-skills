@@ -32,4 +32,4 @@ Ask your agent to use `nb-master`, for example: "create a task for X with these 
 - Version pin: pending (PRD §17).
 
 ## License
-Pending: license not chosen yet.
+MIT. See [LICENSE](LICENSE).
