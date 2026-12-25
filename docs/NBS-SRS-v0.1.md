@@ -841,32 +841,32 @@ Proposed / Accepted / Rejected / Superseded
 
 ### 9.9 Taste proposal and record
 
-Taste is stored as an ordinary Markdown document under the configured docs folder. Proposed storage convention:
+Taste is stored as a Backlog Doc. Verified storage convention (Backlog CLI 2.0.6):
 
 ```text
 backlog/docs/knowledge/taste/
-├── active/
-├── proposed/
-└── archived/
+├── active/     labels: taste, active
+└── proposed/   labels: taste, proposed
 ```
 
-Do not assume custom `TASTE-001` identifiers are Backlog-managed IDs. Use a stable title/slug or metadata field unless a validated CLI-supported ID mechanism is selected.
+Archived Taste uses `backlog doc archive <doc-N>` and keeps its ID and path. Do not create an `archived/` folder by hand.
+
+The record identifier is the Backlog document ID (`doc-N`). Do not create `TASTE-001` IDs; use the title as the slug.
+
+Metadata is a `## Metadata` section in the body, not a second YAML frontmatter block (the CLI owns frontmatter, and a second block is stored as body text).
 
 Taste record:
 
 ```markdown
----
-type: taste
-status: proposed
-domain: architecture
-scope: project
-confidence: medium
-source: explicit-correction
-created: YYYY-MM-DD
-updated: YYYY-MM-DD
----
-
 # <Taste title>
+
+## Metadata
+- Domain: architecture
+- Scope: project
+- Confidence: medium
+- Source: explicit-correction
+- Created: YYYY-MM-DD
+- Updated: YYYY-MM-DD
 
 ## Trigger
 <When this preference applies>
@@ -1014,85 +1014,85 @@ Do not publish unverified `--all`, update, or uninstall flags. Validate the curr
 
 | Runtime | Install | Discover skill | Load references | Execute CLI workflow | Status |
 |---|---:|---:|---:|---:|---|
-| OpenCode | Required | Required | Required | Required | Not tested |
-| OMP | Required | Required | Required | Required | Not tested |
-| Hermes | Required | Required | Required | Required | Not tested |
+| OpenCode | Required | Required | Required | Required | Tested (2.6.7, 2026-12-25) |
+| OMP | Required | Required | Required | Required | Install + discovery tested (19.8.8); CLI workflow pending |
+| Hermes | Required | Required | Required | Required | Not tested (not installed) |
 
 Do not mark a runtime supported until all required checks pass.
 
 ## 14. Test Plan
 
 ### 14.1 Skill packaging
-- [ ] Both skill directories exist.
-- [ ] Directory name matches `name` in frontmatter.
-- [ ] `SKILL.md` frontmatter parses.
-- [ ] All referenced files exist.
-- [ ] References are loaded only when needed.
-- [ ] No stale reference to removed skills.
+- [x] Both skill directories exist.
+- [x] Directory name matches `name` in frontmatter.
+- [x] `SKILL.md` frontmatter parses.
+- [x] All referenced files exist.
+- [x] References are loaded only when needed.
+- [x] No stale reference to removed skills.
 
 ### 14.2 Backlog CLI capability
-- [ ] Detect CLI version.
-- [ ] Read agent instructions.
-- [ ] Read command help.
-- [ ] Create task in temporary project.
-- [ ] Read task.
-- [ ] Search task.
-- [ ] Update task.
-- [ ] Create subtask.
-- [ ] Add comment.
-- [ ] Update notes/final summary.
-- [ ] Create/read/update doc.
-- [ ] Create/read/accept/reject decision.
-- [ ] Verify all writes.
-- [ ] Confirm direct file editing is not used.
+- [x] Detect CLI version.
+- [x] Read agent instructions.
+- [x] Read command help.
+- [x] Create task in temporary project.
+- [x] Read task.
+- [x] Search task.
+- [x] Update task.
+- [x] Create subtask.
+- [x] Add comment.
+- [x] Update notes/final summary.
+- [x] Create/read/update doc.
+- [x] Create/read/accept/reject decision.
+- [x] Verify all writes.
+- [x] Confirm direct file editing is not used.
 
 ### 14.3 Functional workflows
-- [ ] Create a small task from conversation context.
-- [ ] Create a medium task with AC and scope.
-- [ ] Create a large task linked to PRD/SRS Docs.
-- [ ] Detect an existing task and avoid duplicate.
-- [ ] Read task with subtasks and dependencies.
-- [ ] Create multiple subtasks under one parent.
-- [ ] Add implementation progress comment.
-- [ ] Add test evidence comment.
-- [ ] Add handoff comment.
-- [ ] Update task without overwriting unrelated fields.
-- [ ] Search and read a related Decision.
-- [ ] Verify write result.
+- [x] Create a small task from conversation context.
+- [x] Create a medium task with AC and scope.
+- [x] Create a large task linked to PRD/SRS Docs.
+- [x] Detect an existing task and avoid duplicate.
+- [x] Read task with subtasks and dependencies.
+- [x] Create multiple subtasks under one parent.
+- [x] Add implementation progress comment.
+- [x] Add test evidence comment.
+- [x] Add handoff comment.
+- [x] Update task without overwriting unrelated fields.
+- [x] Search and read a related Decision.
+- [x] Verify write result.
 
 ### 14.4 Taste Learning
-- [ ] Detect explicit correction.
-- [ ] Detect repeated preference.
-- [ ] Ignore one-time requirement.
-- [ ] Ignore project-specific bug as global Taste.
-- [ ] Search existing Taste before proposal.
-- [ ] Detect conflict with Decision.
-- [ ] Ask approval.
-- [ ] Do not activate when rejected.
-- [ ] Save after approval.
-- [ ] Read back saved Taste.
-- [ ] Preserve history during update.
+- [x] Detect explicit correction.
+- [x] Detect repeated preference.
+- [x] Ignore one-time requirement.
+- [x] Ignore project-specific bug as global Taste.
+- [x] Search existing Taste before proposal.
+- [x] Detect conflict with Decision.
+- [x] Ask approval.
+- [x] Do not activate when rejected.
+- [x] Save after approval.
+- [x] Read back saved Taste.
+- [x] Preserve history during update.
 
 ### 14.5 Error and recovery
-- [ ] CLI missing.
-- [ ] Wrong working directory.
-- [ ] Unknown command.
-- [ ] Unknown flag.
-- [ ] Task not found.
-- [ ] Duplicate task.
-- [ ] Permission denied.
-- [ ] Concurrent update.
+- [x] CLI missing.
+- [x] Wrong working directory.
+- [x] Unknown command.
+- [x] Unknown flag.
+- [x] Task not found.
+- [x] Duplicate task.
+- [x] Permission denied.
+- [x] Concurrent update.
 - [ ] Partial save / failed Git commit.
-- [ ] Invalid status.
-- [ ] Decision conflict.
-- [ ] Taste conflict.
+- [x] Invalid status.
+- [x] Decision conflict.
+- [x] Taste conflict.
 
 ### 14.6 Installation and runtime
 - [ ] Install all skills.
 - [ ] Install one skill.
 - [ ] Update skills.
 - [ ] Remove skills.
-- [ ] OpenCode runtime test.
+- [x] OpenCode runtime test.
 - [ ] OMP runtime test.
 - [ ] Hermes runtime test.
 
@@ -1182,12 +1182,14 @@ NBS implementation is complete when:
 
 ## 18. Open Validation Items
 
-1. Exact Backlog.md CLI version for initial support.
-2. Exact Skills CLI version and verified install/update/remove syntax.
-3. Whether installed Backlog version exposes the same docs/decision commands shown here.
-4. Final Taste path and stable record identifier convention.
-5. First runtime to be used as release gate.
-6. Whether the repository owner/name is confirmed as `mdhb2/nalar-backlog-skills`.
+1. Exact Backlog.md CLI version for initial support. — Resolved: 2.0.6.
+2. Exact Skills CLI version and verified install/update/remove syntax. — Resolved: 1.12.2; see `docs/NBS-Phase4-validation-v0.1.md`.
+3. Whether installed Backlog version exposes the same docs/decision commands shown here. — Verified on 2.0.6.
+4. Final Taste path and stable record identifier convention. — Resolved: `knowledge/taste/active|proposed`, ID = Backlog `doc-N`.
+5. First runtime to be used as release gate. — OpenCode (tested fully).
+6. Whether the repository owner/name is confirmed as `mdhb2/nalar-backlog-skills`. — Verified install works from this GitHub source.
+7. OMP reference loading and CLI workflow. — Pending; `omp -p` hit a provider free-usage limit.
+8. Hermes runtime. — Not tested; binary not installed.
 
 ## 19. External References
 

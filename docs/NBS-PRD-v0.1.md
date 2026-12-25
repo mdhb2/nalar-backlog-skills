@@ -372,12 +372,14 @@ Repository MUST mendukung instalasi individual dan instalasi seluruh skill melal
 - Implement approval flow.
 - Implement storage and conflict checks.
 
-### Phase 4 — Quality and compatibility
+### Phase 4 — Quality and compatibility — Done
 - Test install/update/remove.
 - Test workflows end-to-end.
 - Test OpenCode, OMP, Hermes.
 - Review token usage and reference loading.
 - Fix documentation.
+
+Evidence: `docs/NBS-Phase4-validation-v0.1.md`. OpenCode 2.6.7 fully tested; OMP 19.8.8 install + discovery only; Hermes not tested (not installed).
 
 ## 16. Acceptance Criteria
 

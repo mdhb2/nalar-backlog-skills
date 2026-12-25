@@ -39,8 +39,9 @@ Ask your agent to use `nb-master`, for example: "create a task for X with these 
 - Write result unclear: read the record back (`backlog task view <id> --json`) before retrying.
 
 ## Status
-- Runtime support: not yet tested for OpenCode, OMP, or Hermes. No runtime is marked supported.
-- Version pin: pending (PRD §17).
+- Runtime support: OpenCode 2.6.7 tested for install, discovery, reference loading, and CLI workflow. OMP 19.8.8 tested for install and discovery only. Hermes not tested (not installed). See `docs/NBS-Phase4-validation-v0.1.md`.
+- Version pin: Backlog.md CLI 2.0.6, Skills CLI 1.12.2.
+- Phase 4 validation: see `docs/NBS-Phase4-validation-v0.1.md`.
 
 ## License
 MIT. See [LICENSE](LICENSE).

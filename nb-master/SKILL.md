@@ -17,11 +17,11 @@ Entry point for Backlog operations. Use the `backlog` CLI only. Never edit Backl
 
 | Intent | Load reference | Load template |
 |---|---|---|
-| Create task, duplicate check | `references/backlog-write.md`, `references/writing-standards.md` | `templates/task-small|medium|large.md` |
+| Create task, duplicate check | `references/backlog-write.md`, `references/writing-standards.md` | `templates/task-small.md` or `templates/task-medium.md` or `templates/task-large.md` |
 | Read task, search, list | `references/backlog-read.md` | none |
 | Update task fields | `references/backlog-write.md` | none |
 | Subtask | `references/backlog-write.md` | `templates/subtask.md` |
-| Comment, progress, test, handoff | `references/task-lifecycle.md` | `templates/implementation-comment.md`, `testing-comment.md`, `handoff-comment.md` |
+| Comment, progress, test, handoff | `references/task-lifecycle.md` | `templates/implementation-comment.md`, `templates/testing-comment.md`, `templates/handoff-comment.md` |
 | Docs (PRD, SRS, guide) | `references/artifact-mapping.md`, `references/backlog-write.md` | `templates/prd.md`, `templates/srs.md` |
 | Decision | `references/artifact-mapping.md`, `references/backlog-write.md` | `templates/decision.md` |
 
