@@ -347,7 +347,7 @@ Repository MUST mendukung instalasi individual dan instalasi seluruh skill melal
 
 ## 15. Delivery Plan
 
-### Phase 0 — CLI capability validation
+### Phase 0 — CLI capability validation — Done
 - Determine supported Backlog CLI version.
 - Read `backlog agent-instructions`.
 - Validate task, subtask, comments, docs, and decisions commands.
@@ -359,7 +359,7 @@ Repository MUST mendukung instalasi individual dan instalasi seluruh skill melal
 - Add references and templates.
 - Add README and installation instructions.
 
-### Phase 2 — `nb-master`
+### Phase 2 — `nb-master` — Done
 - Implement create/read/update/search workflows.
 - Add templates and artifact mapping.
 - Add duplicate detection.
